@@ -1,0 +1,10 @@
+.env
+*.env
+node_modules/
+__pycache__/
+venv/
+.venv/
+vector_db/
+documents/
+backend/uploads/
+*.pyc
